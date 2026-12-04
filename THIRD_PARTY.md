@@ -61,6 +61,10 @@
 
 **除此之外未修改任何算法逻辑。** 我们的工作主要在于分析、对照实验与提交策略（见 README §3）。
 
+上表中列出的**上述改动本身**（参数取值调整及配套注释、本文档、README 与 `LICENSING.md`）为本人原创，
+以 **MIT-0** 授权，见 [`LICENSING.md`](LICENSING.md) 与 [`LICENSE-MIT-0`](LICENSE-MIT-0)；
+承载这些改动的 notebook 其余代码仍为上游 Apache-2.0。
+
 ---
 
 如有署名遗漏或署名方式不当，请通过 GitHub Issue 指出，我们会立即更正。
