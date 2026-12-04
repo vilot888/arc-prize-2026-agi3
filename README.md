@@ -1,5 +1,10 @@
 # ARC Prize 2026 — ARC-AGI-3 · weitaoguo 参赛方案
 
+> **许可（双轨 Licensing）**
+> 本人原创贡献（本 README、`LICENSING.md`、启动超时修复与参数调优、分析结论）以 **MIT-0** 授权 → 见 [`LICENSE-MIT-0`](LICENSE-MIT-0)。
+> 衍生自上游代码的部分（两份 notebook 的 harness 主体）保持上游的 **Apache-2.0** → 见 [`LICENSE`](LICENSE) 与 [`THIRD_PARTY.md`](THIRD_PARTY.md)。
+> 完整范围划分见 [`LICENSING.md`](LICENSING.md)。
+
 本仓库是 **Kaggle ARC Prize 2026 · ARC-AGI-3** 赛道参赛者 `weitaoguo` 的方案开源，用于满足竞赛规则中的开源要求：
 
 > "participants eligible for a prize will be removed from the competition if they do not open source their solutions."
@@ -145,8 +150,20 @@ os.environ['ARC3_HTTP_RETRY_INITIAL_SECONDS'] = '3600'   # 900 -> 3600 秒
 
 ## 6. 许可与署名
 
-- **本仓库**：Apache License 2.0（见 `LICENSE`）——因衍生自 Apache-2.0 的上游代码，按许可要求继承。
-- **第三方组件署名**：见 `THIRD_PARTY.md`。
+本仓库按「原创 / 衍生」**分区双轨**授权：
+
+| 范围 | 内容 | 许可 |
+|---|---|---|
+| **本人原创** | 本 `README.md`、`LICENSING.md`、`LICENSE-MIT-0`；§3.1 的启动超时诊断与修复（`SERVER_STARTUP_TIMEOUT` 720→3300、`ARC3_HTTP_RETRY_INITIAL_SECONDS` 900→3600）；§3.2 / §3.3 / §3.4 / §3.5 的消融与选票分析结论 | **MIT-0** — 见 `LICENSE-MIT-0`（无条件、无署名要求，等同公有领域） |
+| **上游衍生** | `notebooks/arc3-form-d1-t55.ipynb`、`notebooks/arc3-slm-plus-v2.ipynb` 中的 harness / 调度 / 记忆主体代码 | **Apache-2.0** — 见 `LICENSE`，署名见 `THIRD_PARTY.md` |
+
+上游衍生部分因其原始许可为 Apache-2.0，按其条款保留声明，未作更宽授权；本人原创部分以 MIT-0
+授权，即无条件、无署名要求、可用于任何目的，符合 ARC Prize 对参赛者自撰代码
+「permissive public domain license (eg. CC0 or MIT-0)」的要求。
+
+如需仅取用本人原创的改动（而非完整 notebook），可直接适用 `LICENSE-MIT-0` 条款，无需署名。
+
+- **第三方组件署名**：见 [`THIRD_PARTY.md`](THIRD_PARTY.md)。
 
 ### 贡献归属说明（重要）
 
